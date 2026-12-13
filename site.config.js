@@ -49,6 +49,15 @@ window.SITE = {
       icon: "id",
       primary: false,
       newTab: false
+    },
+    {
+      type: "link",
+      label: "Office 部署",
+      hint: "officetool.plus",
+      href: "https://www.officetool.plus/zh-cn/",
+      icon: "office",
+      primary: false,
+      newTab: true
     }
   ],
 
