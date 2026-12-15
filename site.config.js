@@ -15,16 +15,31 @@ window.SITE = {
   },
 
   /* ---------- 背景 ---------- */
-  // 可选："assets/bg-night.jpg"（星夜雪山） / "assets/bg-morning.jpg"（晨雾湖山）
+  // 可选："bg-night.jpg"（星夜雪山） / "bg-morning.jpg"（晨雾湖山）
   backgroundImage: "bg-night.jpg",
 
+  // 图片填充方式："cover" 铺满整屏（会裁掉一点边缘）；"contain" 完整显示不裁切（可能留黑边）
+  backgroundFit: "cover",
+
   // 背景压暗程度，0 = 不压，1 = 全黑。字看不清就往上调。
-  overlay: 0.42,
+  overlay: 0.36,
 
   /* ---------- 中间的大字与副标题 ---------- */
   wordmark: "DREAM",
   overline: "PRIVATE SPACE · 2026",
   subtitle: "山湖之间，留一处只属于自己的清净",
+
+  // 首页自动打字的内容（逐字打出→停顿→删掉→下一条）。删掉这段就退回显示上面的 subtitle
+  taglines: [
+    "不过是些许风霜罢了。",
+    "宿命天成命中败，仙尊悔而我不悔。",
+    "岂不闻天无绝人之路，只要我想走，路就在脚下。",
+    "今朝剑指叠云处，炼蛊炼人还炼天。",
+    "落魄谷中寒风吹，春秋蝉鸣少年归。",
+    "早岁已知世事艰，仍许飞鸿荡云间。",
+    "这世间真是英杰无数啊。",
+    "没有被这个世界改变，已经算得上伟大的成功。"
+  ],
   signature: "胡杺宏 的个人主页",
 
   /* ---------- 下方按钮 ----------
@@ -49,15 +64,6 @@ window.SITE = {
       icon: "id",
       primary: false,
       newTab: false
-    },
-    {
-      type: "link",
-      label: "Office 部署",
-      hint: "officetool.plus",
-      href: "https://www.officetool.plus/zh-cn/",
-      icon: "office",
-      primary: false,
-      newTab: true
     }
   ],
 
